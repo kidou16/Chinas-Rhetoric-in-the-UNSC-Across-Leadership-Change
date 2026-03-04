@@ -34,7 +34,7 @@ The script expects a `datafiles` directory containing:
 - `docs.RData`: The raw corpus data.
 - `docs_meta.RData`: Metadata associated with the speeches.
 
-*Note: These data files are large and may not be included in the repository by default.*
+*Note: These data files are large and not included in the repository.*
 
 ## Usage
 
