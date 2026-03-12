@@ -5,6 +5,9 @@ This project analyzes the rhetorical shifts in China's speeches at the United Na
 
 The project utilizes R for text mining, topic modeling, and sentiment analysis to uncover patterns in diplomatic languge and strategic priorities.
 
+## Poster
+![Poster Preview](./poster-preview.png)
+
 ## Features & Analyses
 
 The R script (`UNdata.R`) performs the following key analyses:
